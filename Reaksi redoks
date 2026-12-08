@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Reaksi Redoks</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f5ff;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #123b72, #2785c9);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #123b72;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #155e9b;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #237bb5;
+            margin-top: 15px;
+        }
+
+        .contoh {
+            background: #e8f3ff;
+            border-left: 5px solid #2785c9;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #1769aa;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #104574;
+        }
+
+        #hasil {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #123b72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MEDIA PEMBELAJARAN KIMIA</h1>
+    <h2 style="color:white;">REAKSI REDOKS</h2>
+    <p>Belajar Memahami Oksidasi dan Reduksi dengan Mudah</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#materi">Materi</a>
+    <a href="#contoh">Contoh</a>
+    <a href="#kuis">Kuis</a>
+</nav>
+
+<div class="container">
+
+    <section id="beranda">
+        <h2>Selamat Datang!</h2>
+        <p>
+            Website ini merupakan media pembelajaran kimia
+            yang membahas materi reaksi reduksi dan oksidasi
+            (redoks). Melalui website ini, siswa dapat
+            mempelajari konsep dasar redoks, bilangan oksidasi,
+            contoh reaksi, dan latihan soal.
+        </p>
+    </section>
+
+    <section id="materi">
+        <h2>1. Pengertian Reaksi Redoks</h2>
+
+        <p>
+            Reaksi redoks adalah reaksi kimia yang melibatkan
+            proses oksidasi dan reduksi secara bersamaan.
+            Reaksi ini ditandai dengan adanya perpindahan
+            elektron atau perubahan bilangan oksidasi.
+        </p>
+
+        <h3>2. Pengertian Oksidasi</h3>
+        <p>
+            Oksidasi merupakan proses pelepasan elektron
+            atau kenaikan bilangan oksidasi suatu unsur.
+        </p>
+
+        <div class="contoh">
+            Contoh: Zn → Zn²⁺ + 2e⁻
+            <br>
+            Seng mengalami oksidasi karena melepaskan elektron.
+        </div>
+
+        <h3>3. Pengertian Reduksi</h3>
+        <p>
+            Reduksi merupakan proses penerimaan elektron
+            atau penurunan bilangan oksidasi suatu unsur.
+        </p>
+
+        <div class="contoh">
+            Contoh: Cu²⁺ + 2e⁻ → Cu
+            <br>
+            Tembaga mengalami reduksi karena menerima elektron.
+        </div>
+
+        <h3>4. Bilangan Oksidasi</h3>
+        <p>
+            Bilangan oksidasi adalah angka yang menunjukkan
+            muatan relatif suatu atom dalam senyawa atau ion.
+        </p>
+
+        <ul>
+            <li>Unsur bebas memiliki biloks 0.</li>
+            <li>Ion monoatomik memiliki biloks sesuai muatannya.</li>
+            <li>Oksigen umumnya memiliki biloks -2.</li>
+            <li>Hidrogen umumnya memiliki biloks +1.</li>
+            <li>Jumlah biloks dalam senyawa netral adalah 0.</li>
+        </ul>
+    </section>
+
+    <section id="contoh">
+        <h2>5. Contoh Reaksi Redoks</h2>
+
+        <div class="contoh">
+            <h3>Reaksi:</h3>
+            <p><b>Zn + CuSO₄ → ZnSO₄ + Cu</b></p>
+
+            <p>
+                Zn memiliki biloks 0 dan berubah menjadi +2.
+                Artinya, Zn mengalami oksidasi.
+            </p>
+
+            <p>
+                Cu memiliki biloks +2 dan berubah menjadi 0.
+                Artinya, Cu mengalami reduksi.
+            </p>
+        </div>
+
+        <h3>Contoh dalam Kehidupan Sehari-hari</h3>
+        <ul>
+            <li>Perkaratan besi.</li>
+            <li>Pembakaran kayu.</li>
+            <li>Proses respirasi.</li>
+            <li>Reaksi dalam baterai.</li>
+        </ul>
+    </section>
+
+    <section id="kuis">
+        <h2>6. Kuis Reaksi Redoks</h2>
+
+        <p>
+            <b>Soal 1:</b> Proses pelepasan elektron
+            disebut dengan istilah?
+        </p>
+
+        <button onclick="jawab('A')">A. Reduksi</button>
+        <button onclick="jawab('B')">B. Oksidasi</button>
+        <button onclick="jawab('C')">C. Netralisasi</button>
+
+        <p id="hasil"></p>
+    </section>
+
+</div>
+
+<footer>
+    <p>Media Pembelajaran Kimia - Reaksi Redoks</p>
+    <p>Belajar Kimia Menjadi Lebih Menyenangkan!</p>
+</footer>
+
+<script>
+    function jawab(pilihan) {
+        const hasil = document.getElementById("hasil");
+
+        if (pilihan === "B") {
+            hasil.innerHTML = "Benar! Oksidasi adalah proses pelepasan elektron.";
+            hasil.style.color = "green";
+        } else {
+            hasil.innerHTML = "Jawaban belum tepat. Silakan coba lagi!";
+            hasil.style.color = "red";
+        }
+    }
+</script>
+
+</body>
+</html>
